@@ -78,6 +78,7 @@ Assistente operacional integrado capaz de:
 * ViaCEP API
 * OpenStreetMap
 * Nominatim
+* API Gemini
 
 ---
 
